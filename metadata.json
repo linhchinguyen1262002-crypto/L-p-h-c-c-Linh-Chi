@@ -1,0 +1,6 @@
+{
+  "name": "Vươn Tới Đỉnh Cao Toán Học – Lớp 2",
+  "description": "Website trò chơi trắc nghiệm ABCD ôn tập toàn bộ kiến thức Toán lớp 2 vui nhộn, thân thiện và hiện đại dành cho học sinh tiểu học.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
